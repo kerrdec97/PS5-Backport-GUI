@@ -1,5 +1,32 @@
 # Changelog
 
+Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
+
+## 29 November 2026 — 0.3.5-test6 (testing build)
+
+- Dumps made with dump_runner build again: the dump tool's launchers (`dump_runner.elf`, `dump_runner_toggle_enabled.elf`) are left out of the build instead of stopping it as "probably still encrypted" ([#40](https://github.com/kerrdec97/PS5-Backport-GUI/issues/40)).
+- Settings > Troubleshooting: **Allow a Target SDK above a game's own SDK (untested)** ([#34](https://github.com/kerrdec97/PS5-Backport-GUI/issues/34), [#39](https://github.com/kerrdec97/PS5-Backport-GUI/issues/39)).
+- Add DLC says plainly when ProsperoPatches or the PlayStation Store doesn't list the game.
+
+## 27 November 2026 — 0.3.5-test5 (testing build)
+
+- **Linux and macOS versions** (Linux AppImage / .tar.gz; macOS Apple Silicon and Intel).
+- **GTA VI (PPSA38500, 01.002.001):** the program makes the package that works on consoles from your own game files; **PS5 Pro console** gives the Pro package.
+- **Add DLC:** finds a game's DLC and adds the dlc_emu libraries and a `dlc_emu.ini` to the backport ZIP.
+
+## 16–17 November 2026 — 0.3.5-test1 to test4 (testing builds)
+
+- **Offline mode (skip PSN sign-in)**, one **PS5 Pro console** tick (the GPU fix moved to Settings > Troubleshooting), Restore from the game list, clearer run results.
+- Fixes for R-Type Delta audio ([#32](https://github.com/kerrdec97/PS5-Backport-GUI/issues/32)), Planet Zoo 2, STAR WARS Galactic Racer ([#31](https://github.com/kerrdec97/PS5-Backport-GUI/issues/31)), Haste, Risk of Rain 2, Card Shop Simulator and Mordhau, and many reliability fixes.
+
+## 1 November 2026 — 0.3.4
+
+- **Switch AMPR / PlayGo** tool; FINAL FANTASY RESONANCE audio fix ([#28](https://github.com/kerrdec97/PS5-Backport-GUI/issues/28)).
+
+## 18–22 October 2026 — 0.3.1 to 0.3.3
+
+- See the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases).
+
 ## 18 October 2026
 
 ## New: PS5 Pro PSSR 2 test

@@ -23,7 +23,7 @@ Open an issue (or comment on the game's existing issue) with:
 
 - game title, PPSA ID and game version;
 - exact firmware and console model (original, Slim or Pro);
-- program version and options (Target SDK, PS5 Pro fix);
+- program version, computer (Windows, Linux or Mac) and options (Target SDK, PS5 Pro console, Offline mode);
 - the level reached from the table above, and how long you played.
 
 ## Results

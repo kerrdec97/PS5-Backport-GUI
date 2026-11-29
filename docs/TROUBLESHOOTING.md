@@ -48,9 +48,10 @@ open, check free space and antivirus, then report it with the logs.
 A finished backport has passed offline checks only. **It is not proof that the game works.**
 
 ### Black screen or GPU hang
-- On **FW 5.00 or later**, try **Target SDK 5** (or higher, up to the game's own SDK). This has fixed some black
-  screens, not all.
-- On a **PS5 Pro**, try the **PS5 Pro fix** option.
+- On **FW 5.00 or later**, try **Target SDK 5** (or higher, up to the game's own SDK; Settings > Troubleshooting can
+  allow higher, untested). This has fixed some black screens, not all.
+- On a **PS5 Pro**, tick **PS5 Pro console**; on Pro firmware below 12, also try the **PS5 Pro GPU fix** in Settings >
+  Troubleshooting.
 - Report it with a klog. Use **Capture hang** in the Console Logs tab while the screen is black.
 
 ### Crash on startup or during gameplay
