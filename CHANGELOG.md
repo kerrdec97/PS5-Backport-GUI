@@ -2,6 +2,15 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 2 December 2026 — 0.3.5-test8 (testing build)
+
+Same engine as 0.3.5-test7, plus four new tools. None has a console result yet.
+
+- **Explain a console crash** (More tools, or right-click a game): reads a console log (live, a saved klog or a Log Sender ZIP) and says what stopped the game, the console's firmware and model, and for PRX_NOT_RESOLVED_FUNCTION the system function the game called.
+- **Report a test result** (right-click a game): opens the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml) filled in with the game, the build and its options.
+- **ShadowMountPlus 1.7 package** (More tools, or right-click a game): the backport files in one `<TITLEID> <title>` folder for `/data/homebrew/backports/`, with a note to turn standalone BackPork off.
+- **Extra builds** (the + beside Target SDK): more SDK builds and a PS5 Pro build after each game's backport.
+
 ## 2 December 2026 — 0.3.5-test7 (testing build)
 
 - Games that keep data files in an executable format (TMNT: Splintered Fate) build again: such files have no PS5 module information, are left out of the build and are named in the log ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41)).

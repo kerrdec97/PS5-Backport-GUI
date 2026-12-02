@@ -19,11 +19,11 @@
 
 ---
 
-## Current testing build — 0.3.5-test7 (2 December 2026)
+## Current testing build — 0.3.5-test8 (2 December 2026)
 
-### **[⬇ Download 0.3.5-test7](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test7)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.5-test8](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test8)** — Windows, Linux and macOS
 
-**0.3.5-test7:** games that keep data files in an executable format build again ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41), TMNT: Splintered Fate), and games that ask for the low-energy CPU mask get a stand-in on firmware below 12.70 ([#39](https://github.com/kerrdec97/PS5-Backport-GUI/issues/39)). Neither fix has a console result yet — please report yours with the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml). Confirmed results so far are on the [compatibility page](docs/COMPATIBILITY.md).
+**0.3.5-test8:** four new tools — **Explain a console crash** (reads a console log and says what stopped the game; for PRX_NOT_RESOLVED_FUNCTION it names the missing system function), **Report a test result** (opens the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml) filled in), a **ShadowMountPlus 1.7 package** of a backport, and **Extra builds** (more SDK targets and a PS5 Pro build in one run). Same engine as 0.3.5-test7, which fixed games with data files in an executable format ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41)) and added a stand-in for the low-energy CPU mask below firmware 12.70 ([#39](https://github.com/kerrdec97/PS5-Backport-GUI/issues/39)). None of this has a console result yet. Confirmed results so far are on the [compatibility page](docs/COMPATIBILITY.md).
 
 **New during 0.3.5 (testing builds):**
 - **Linux and macOS versions** — a Linux AppImage (and .tar.gz) and macOS apps for Apple Silicon and Intel, alongside the Windows EXE.
