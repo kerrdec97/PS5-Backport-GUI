@@ -2,6 +2,11 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 2 December 2026 — 0.3.5-test7 (testing build)
+
+- Games that keep data files in an executable format (TMNT: Splintered Fate) build again: such files have no PS5 module information, are left out of the build and are named in the log ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41)).
+- Games that ask for the low-energy CPU mask (It Takes Two) get a stand-in on firmware below 12.70 instead of stopping with PRX_NOT_RESOLVED_FUNCTION; firmware that has the function uses its own ([#39](https://github.com/kerrdec97/PS5-Backport-GUI/issues/39)). Not yet tested on a console.
+
 ## 29 November 2026 — 0.3.5-test6 (testing build)
 
 - Dumps made with dump_runner build again: the dump tool's launchers (`dump_runner.elf`, `dump_runner_toggle_enabled.elf`) are left out of the build instead of stopping it as "probably still encrypted" ([#40](https://github.com/kerrdec97/PS5-Backport-GUI/issues/40)).

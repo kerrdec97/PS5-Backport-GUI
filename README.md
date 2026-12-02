@@ -19,11 +19,11 @@
 
 ---
 
-## Current testing build — 0.3.5-test6 (29 November 2026)
+## Current testing build — 0.3.5-test7 (2 December 2026)
 
-### **[⬇ Download 0.3.5-test6](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test6)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.5-test7](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test7)** — Windows, Linux and macOS
 
-**0.3.5-test6:** dumps made with dump_runner build again ([#40](https://github.com/kerrdec97/PS5-Backport-GUI/issues/40)), a new Settings option lets a game built with an old SDK be built for a higher Target SDK ([#34](https://github.com/kerrdec97/PS5-Backport-GUI/issues/34)), and Add DLC says plainly when a site doesn't list the game. Nothing new in this build has a console result yet — please report yours in the [issues](https://github.com/kerrdec97/PS5-Backport-GUI/issues).
+**0.3.5-test7:** games that keep data files in an executable format build again ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41), TMNT: Splintered Fate), and games that ask for the low-energy CPU mask get a stand-in on firmware below 12.70 ([#39](https://github.com/kerrdec97/PS5-Backport-GUI/issues/39)). Neither fix has a console result yet — please report yours with the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml). Confirmed results so far are on the [compatibility page](docs/COMPATIBILITY.md).
 
 **New during 0.3.5 (testing builds):**
 - **Linux and macOS versions** — a Linux AppImage (and .tar.gz) and macOS apps for Apple Silicon and Intel, alongside the Windows EXE.

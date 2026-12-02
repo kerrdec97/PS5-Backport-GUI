@@ -1,0 +1,86 @@
+name: Test result
+description: Tell us how a backport ran on your console (it worked, or how far it got)
+title: "[Result]: "
+labels: [test-result]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for testing. Results are collected in docs/COMPATIBILITY.md, per game, console model and firmware. A result on one firmware or model says nothing about another, so please give the exact values. If the game crashed and you want help, open a Bug report with the logs instead."
+  - type: input
+    id: game_title
+    attributes:
+      label: "Game title"
+    validations:
+      required: true
+  - type: input
+    id: ppsa
+    attributes:
+      label: "PPSA title ID"
+      placeholder: "PPSA12345"
+    validations:
+      required: true
+  - type: input
+    id: game_version
+    attributes:
+      label: "Game version"
+      placeholder: "01.003.000"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: "Exact PS5 firmware"
+      placeholder: "9.60 (exact value, not 9.xx)"
+    validations:
+      required: true
+  - type: dropdown
+    id: console
+    attributes:
+      label: "Console model"
+      options:
+        - "Original / Fat PS5"
+        - "PS5 Slim"
+        - "PS5 Pro"
+        - "Other / Unknown"
+    validations:
+      required: true
+  - type: input
+    id: tool_version
+    attributes:
+      label: "PS5 Backport build identifier"
+      placeholder: "From the app or exported logs, for example 0.3.5-test7"
+    validations:
+      required: true
+  - type: input
+    id: options
+    attributes:
+      label: "Options used"
+      placeholder: "Target SDK, PS5 Pro console, Offline mode, Add DLC, Switch AMPR / PlayGo"
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: "How far did it get?"
+      options:
+        - "Played for a while, saving and loading work"
+        - "Reached the menu or gameplay"
+        - "Started, then stopped or froze"
+        - "Did not start"
+    validations:
+      required: true
+  - type: input
+    id: played
+    attributes:
+      label: "How long did you play?"
+      placeholder: "For example: 2 hours, up to chapter 3"
+  - type: input
+    id: loader
+    attributes:
+      label: "Loading / mounting method and exact version"
+      placeholder: "For example: ShadowMount+ 1.7, etaHEN 2.1, fpkg"
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Anything else"
+      description: "Audio, saves, trophies, performance, graphics. No game files or personal data."

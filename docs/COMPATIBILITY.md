@@ -19,7 +19,7 @@ A result on a base PS5 says nothing about a PS5 Pro, and a result on one firmwar
 
 ## Reporting a test result
 
-Open an issue (or comment on the game's existing issue) with:
+Use the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml) (or comment on the game's existing issue) with:
 
 - game title, PPSA ID and game version;
 - exact firmware and console model (original, Slim or Pro);
@@ -33,4 +33,10 @@ each result.
 
 | Game | PPSA | Game version | Console model | Firmware | Options | Level | Issue |
 |---|---|---|---|---|---|---|---|
-| *No public results yet* | | | | | | | |
+| FINAL FANTASY RESONANCE Deluxe Edition | PPSA31544 | 01.000.001 | Original | 4.50, 5.50 | 0.3.3+, Target SDK 5 (5.50) | Reported working by users (audio fixed) | [#28](https://github.com/kerrdec97/PS5-Backport-GUI/issues/28) |
+| Kitten Island | PPSA19297 | 01.000.000 | Original | 7.61 | 0.3.5-test6, Target SDK 7 | Reported working by a user (played through level 5) | [#33](https://github.com/kerrdec97/PS5-Backport-GUI/issues/33) |
+| R-Type Delta: HD Boosted | PPSA26414 | 01.000.002 | Original | 4.xx, 7.61 | 0.3.4+, Target SDK 7 (7.61) | Reported working by users (audio fixed) | [#32](https://github.com/kerrdec97/PS5-Backport-GUI/issues/32) |
+| STAR WARS: Galactic Racer | PPSA28416 | 01.003.001 | Original | 12.40 | 0.3.5 testing build, Target SDK 5, installed as fpkg | Reported working by a user (boots) | [#31](https://github.com/kerrdec97/PS5-Backport-GUI/issues/31) |
+| The Last of Us Part II Remastered | PPSA10662 | 01.002.000 | Slim | 6.02 | 0.3.5-test6, Target SDK 6, dump_runner dump | Reported working by a user | [#40](https://github.com/kerrdec97/PS5-Backport-GUI/issues/40) |
+
+Last updated 2 December 2026. A result is the reporter's own account; it was not checked independently.
