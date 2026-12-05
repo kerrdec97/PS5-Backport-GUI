@@ -2,6 +2,18 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 5 December 2026 — 0.3.5-test9 (testing build)
+
+Nothing new here has a console result yet: everything below is a test, not a confirmed fix.
+
+- **Import check, per firmware** (right-click a game, or More tools): before anything is built, the program looks up every function the game asks the console for on each firmware from 4.03 to 13.60 and says what is missing, on which firmware, and which file asks for it. It also runs during every build and asks before building a game it marks as at risk ("Build anyway" or "Skip this game"). The same check says whether the game declares PS5 Pro support and has PSSR.
+- **Your console's firmware** (Settings > Your console, optional): the program says under Target SDK which builds load on your console, asks before it makes one that does not, and reads the import check for your firmware. It changes nothing in a build.
+- **Dump check before a build**: Start Backport first looks at the game folder and says straight away when no build can be made from it (an empty or cut-off `eboot.bin` or library, a dump that is still encrypted, missing Unity module files, a backport folder inside the game folder). It can be run on its own from a game's right-click menu. It only reads file headers.
+- A game that closes at once on firmware 4.03 with no error ([#43](https://github.com/kerrdec97/PS5-Backport-GUI/issues/43), Marvel's Spider-Man: Miles Morales): its `param.json` asks for a GPU page table smaller than firmware 4.03 accepts. A Target SDK 4 build now includes a `param.json` without that setting. Copy it to the console with the other files, and remove and re-add the game if it was already added.
+- Games with hash-named data files ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41), TMNT: Splintered Fate): a file with no file suffix that cannot be converted is left out of the build and named, instead of stopping the build.
+- **Add DLC** keeps the entitlement keys, `[PSAL]` entries and download statuses of a `dlc_emu.ini` you already had, reads a list saved as "UTF-8 with BOM" completely, and has a "Read a dlc_emu.ini…" button.
+- **Explain a console crash** also explains a start the console refused and a console (kernel) crash on closing a game, and is fast on a normal log. Time left in a batch; "Copy this session's results (text)".
+
 ## 2 December 2026 — 0.3.5-test8 (testing build)
 
 Same engine as 0.3.5-test7, plus four new tools. None has a console result yet.

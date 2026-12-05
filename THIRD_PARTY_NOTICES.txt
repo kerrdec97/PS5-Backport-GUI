@@ -25,6 +25,17 @@ Known-good AMPR / PlayGo libraries bundled since 0.3.4 (the "Switch AMPR / PlayG
   link against them.
 - The other bundled libraries (AMPR 82484486, AMPR 0aadd31d, PlayGo a0f20f40) are the
   compatibility providers the program's engine already writes into every backport.
+
+DLC libraries bundled since 0.3.5-test5 (the "Add DLC" option)
+--------------------------------------------------------------
+- dlc_emu 0.3 (libSceAppContent.sprx, libSceNpEntitlementAccess.sprx, libSceGameUpdate.sprx) -
+  GNU General Public License version 3 (GPL-3.0).
+  https://github.com/drakmor/dlc_emu (release 0.3)
+  The three libraries are redistributed unchanged, as built by the upstream project, and are
+  hash-pinned in the program (app/dlc_emu/MANIFEST.json). Their source code is available at the
+  repository above; the licence text is at https://www.gnu.org/licenses/gpl-3.0.txt and in this
+  file (klogsrv / ftpsrv section). The GPL-3.0 applies to these three files only; the program
+  copies them into a backport when you use Add DLC and does not link against them.
 ===============================================================================
 Python 3.14.7 runtime and standard library
 https://www.python.org/

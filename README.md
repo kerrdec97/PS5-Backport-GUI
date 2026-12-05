@@ -19,16 +19,17 @@
 
 ---
 
-## Current testing build — 0.3.5-test8 (2 December 2026)
+## Current testing build — 0.3.5-test9 (5 December 2026)
 
-### **[⬇ Download 0.3.5-test8](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test8)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.5-test9](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test9)** — Windows, Linux and macOS
 
-**0.3.5-test8:** four new tools — **Explain a console crash** (reads a console log and says what stopped the game; for PRX_NOT_RESOLVED_FUNCTION it names the missing system function), **Report a test result** (opens the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml) filled in), a **ShadowMountPlus 1.7 package** of a backport, and **Extra builds** (more SDK targets and a PS5 Pro build in one run). Same engine as 0.3.5-test7, which fixed games with data files in an executable format ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41)) and added a stand-in for the low-energy CPU mask below firmware 12.70 ([#39](https://github.com/kerrdec97/PS5-Backport-GUI/issues/39)). None of this has a console result yet. Confirmed results so far are on the [compatibility page](docs/COMPATIBILITY.md).
+**0.3.5-test9:** an **import check** (before anything is built, the program looks up every function the game asks the console for on each firmware from 4.03 to 13.60, says what is missing and on which firmware, and asks before it builds a game it marks as at risk), **Your console's firmware** in Settings (the program then says which Target SDK builds load on your console), and a **dump check** before a build (it names an empty or cut-off file, missing Unity modules or a backport folder inside the game folder, and says what to do). Fixes to test: a game that closes at once on firmware 4.03 with no error ([#43](https://github.com/kerrdec97/PS5-Backport-GUI/issues/43), Marvel's Spider-Man: Miles Morales), games with hash-named data files ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41), TMNT: Splintered Fate), and Add DLC keeping the settings of a `dlc_emu.ini` you already had. None of this has a console result yet — please report yours with the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml). Confirmed results so far are on the [compatibility page](docs/COMPATIBILITY.md).
 
 **New during 0.3.5 (testing builds):**
 - **Linux and macOS versions** — a Linux AppImage (and .tar.gz) and macOS apps for Apple Silicon and Intel, alongside the Windows EXE.
 - **GTA VI (PPSA38500, 01.002.001)** — the program makes the package that works on consoles from your own game files; tick **PS5 Pro console** for the Pro package (Pro mode and PSSR).
 - **Add DLC** — finds a game's DLC and adds the dlc_emu libraries and a `dlc_emu.ini` to the backport ZIP.
+- **Explain a console crash**, **Report a test result**, a **ShadowMountPlus 1.7 package** of a backport, and **Extra builds** (more SDK targets and a PS5 Pro build in one run).
 - **Offline mode** (skip PSN sign-in), one **PS5 Pro console** tick, **Restore** from the game list, clearer run results, and fixes for many reported games (R-Type Delta, Planet Zoo 2, STAR WARS Galactic Racer, Haste, Mordhau and more).
 
 Rebuild your backport from the original game files to pick up the fixes. Full notes for every build are on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases).
