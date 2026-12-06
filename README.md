@@ -19,11 +19,11 @@
 
 ---
 
-## Current testing build — 0.3.5-test10 (6 December 2026)
+## Current testing build — 0.3.5-test11 (6 December 2026)
 
-### **[⬇ Download 0.3.5-test10](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test10)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.5-test11](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.5-test11)** — Windows, Linux and macOS
 
-**0.3.5-test10** is 0.3.5-test9 with one change to what the import check says: a library that no firmware has and the game folder lacks (a file games ship themselves, usually `sce_module/<library>.prx`) is named as a missing file of the game, not counted as functions missing on every firmware. Nothing about what is built changes, so results from 0.3.5-test9 hold.
+**0.3.5-test11** is 0.3.5-test9 with two changes to what the import check says. It no longer asks about `sceSaveDataGetConvertProgress` (missing below firmware 8.00) when the game's own code shows the game cannot call it there. And, from 0.3.5-test10, a library that no firmware has and the game folder lacks (a file games ship themselves, usually `sce_module/<library>.prx`) is named as a missing file of the game, not counted as functions missing on every firmware. Nothing about what is built changes, so results from 0.3.5-test9 hold.
 
 **New since 0.3.5-test8 (0.3.5-test9):** an **import check** (before anything is built, the program looks up every function the game asks the console for on each firmware from 4.03 to 13.60, says what is missing and on which firmware, and asks before it builds a game it marks as at risk), **Your console's firmware** in Settings (the program then says which Target SDK builds load on your console), and a **dump check** before a build (it names an empty or cut-off file, missing Unity modules or a backport folder inside the game folder, and says what to do). Fixes to test: a game that closes at once on firmware 4.03 with no error ([#43](https://github.com/kerrdec97/PS5-Backport-GUI/issues/43), Marvel's Spider-Man: Miles Morales), games with hash-named data files ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41), TMNT: Splintered Fate), and Add DLC keeping the settings of a `dlc_emu.ini` you already had. None of this has a console result yet — please report yours with the [Test result form](https://github.com/kerrdec97/PS5-Backport-GUI/issues/new?template=test_result.yml). Confirmed results so far are on the [compatibility page](docs/COMPATIBILITY.md).
 

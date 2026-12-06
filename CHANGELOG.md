@@ -2,6 +2,12 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 6 December 2026 — 0.3.5-test11 (testing build)
+
+0.3.5-test10 with one more change to the import check. The engine is the same and nothing about what is built changes, so a result from 0.3.5-test9 or -test10 holds for this build.
+
+- **Import check: no question about `sceSaveDataGetConvertProgress` when the game cannot call it.** Firmware below 8.00 does not have this function, so the check counted it as missing and asked before the build. Games only call it while a save conversion they started is running, and on that firmware the build already answers the conversion with "no save to convert". The program now reads the game's code: when every call sits behind that answer, the function is listed under "HANDLED another way" and no question is asked. When the program cannot follow the code, the check stays as it was. Checked on a PC only (Edge Of Memories), not on a console.
+
 ## 6 December 2026 — 0.3.5-test10 (testing build)
 
 0.3.5-test9 with one change to what the import check says. The engine is the same and nothing about what is built changes, so a result from 0.3.5-test9 holds for this build.
