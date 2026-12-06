@@ -2,6 +2,12 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 6 December 2026 — 0.3.5-test10 (testing build)
+
+0.3.5-test9 with one change to what the import check says. The engine is the same and nothing about what is built changes, so a result from 0.3.5-test9 holds for this build.
+
+- **Import check: a library the game folder lacks is named as that, not as a firmware limit.** When a game uses a library that no firmware has at all, the check used to count every one of its functions as "missing on FW 4.03–13.60", which read as if no firmware could run the game. Such a library is a file the game ships itself (usually `sce_module/<library>.prx`). The check now says the game needs that library, that the game folder does not have it, and to copy the file from a complete dump of the game; the firmware range is given for the other missing functions only. Checked on a PC only, not on a console.
+
 ## 5 December 2026 — 0.3.5-test9 (testing build)
 
 Nothing new here has a console result yet: everything below is a test, not a confirmed fix.
