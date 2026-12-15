@@ -2,6 +2,21 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 15 December 2026 — 0.3.6-test1 (testing build)
+
+**Not run on a console.** Tested on a PC only (the program's tests, builds compared file by file with 0.3.5-test11, a full build through the packaged program). Everything that changes what is built or captured is a test, not a confirmed fix. 0.3.5-test11 stays available.
+
+- **Compatibility tab**: one row per game with what is known for one console model and firmware; **Analyse (no build)** runs the dump check and the import check on a game folder. "Confirmed working" only ever comes from a console result for that exact build.
+- **Inspector tab**: a read-only look at a backport ZIP or folder, also one made by another tool (files with size and SHA-256, ZIP integrity, missing, unexpected, duplicate and unsafe entries), and a comparison with a second package or the original files.
+- **Diagnostics tab**: Console Logs plus **Reports**, which keeps each explanation of a console log and each build that did not finish in six parts (what happened, evidence, most likely cause, how sure, what is missing, what to do next), with a redacted copy for an issue.
+- **History tab**: every build with its settings, Target SDK, duration, output and SHA-256; compare two builds, check a package, rebuild with the same settings, add a console result. Saved consoles in Settings.
+- A check that was not made, or could not read every executable, is "incomplete" or "not checked" everywhere, never a pass; a build whose import check is not a pass is amber.
+- The import check reads `.elf`, `.self`, `.so` and suffix-less executables (they were converted but never checked). MGS4 Master Collection's Database app turns out to import 5 functions that firmware 4.03 to 9.60 lack; the built files are unchanged.
+- A file that is a module by its name or place is converted or the build stops and names it; it is no longer left out silently as game data ([#41](https://github.com/kerrdec97/PS5-Backport-GUI/issues/41)). A dump with a damaged module that built before may now stop.
+- Engine `3e08eda5-721d3dc7c4`: on eight games, FW 4xx, Target SDK 6 and 13 and PS5 Pro fix builds are the same bytes as 0.3.5-test11; six of sixteen Target SDK 5 and 10 builds differ in `eboot.bin` (stand-ins for VRR video output, an HTTP2 call and the remote-controller pad call are kept).
+- Console Logs: a hang snapshot always resumes and releases the game and is "complete" only when every thread was read; Capture hang finds games that hand over to a second program (MGS4) and takes a Game PID by hand. Checked with stand-ins only.
+- Wider redaction in exported text; a ZIP with a core dump, screenshot or raw memory says what cannot be redacted first. Finished files are written through to the disk before they replace the old one. A settings or history file nested absurdly deep is treated as damaged on every system (on Linux and macOS it was read and the program failed later).
+
 ## 6 December 2026 — 0.3.5-test11 (testing build)
 
 0.3.5-test10 with one more change to the import check. The engine is the same and nothing about what is built changes, so a result from 0.3.5-test9 or -test10 holds for this build.
