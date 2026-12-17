@@ -2,6 +2,15 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 17 December 2026 — 0.3.6-test2 (testing build)
+
+0.3.6-test1 with two more proven game packages and help with the Target SDK. The engine is the same, so every other game builds exactly the same files as with 0.3.6-test1.
+
+- **Pure Pool Pro 01.011.000 (PPSA28502), V1**: the title-screen crash (a PSN request that failed under the console's sign-in spoof) is fixed by keeping the game on its offline path. Working on a console (user report). No PS5 Pro version.
+- **Phantom Blade Zero 01.304.642 (PPSA34579)**: the start-up crash (a C library function only firmware 11.00+ has) is fixed. Target SDK 4 makes V1 for FW 4.xx (untested there); Target SDK 5 or higher makes V2 for FW 5.00 and later (runs on a console); PS5 Pro makes V2 PRO for Pro FW 9.00 and later, with Pro mode and PSSR (untested). On FW 5.00+ the SDK 4 package stops with a GPU fault, so the program says to choose Target SDK 5.
+- **Target SDK help**: your console's SDK is the first number of its firmware (FW 9.60 = SDK 9, FW 10.01 = SDK 10). SDK 4 runs on most consoles but not for every game; if a game fails with SDK 4 on firmware 5.00 or later, build it again with a higher Target SDK before reporting it. Click the line under Target SDK for the full explanation.
+- **Crash explainer**: `GPU_FAULT_BAD_COMMAND_ASYNC` (0xa0d0c006) after an SDK 4 build on firmware 5.00 or later is named as the likely cause, with the advice to rebuild with a higher Target SDK.
+
 ## 15 December 2026 — 0.3.6-test1 (testing build)
 
 **Not run on a console.** Tested on a PC only (the program's tests, builds compared file by file with 0.3.5-test11, a full build through the packaged program). Everything that changes what is built or captured is a test, not a confirmed fix. 0.3.5-test11 stays available.
