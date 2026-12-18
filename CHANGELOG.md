@@ -2,6 +2,13 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 18 December 2026 — 0.3.6-test4 (testing build)
+
+0.3.6-test3 with two fixes. The engine is the same. Not run on a console.
+
+- **File names spelled the way the game loads them:** some dumps spell a file in the wrong letter case (`prx/akmotion.prx` where the Wwise sound engine loads `AkMotion.prx`, the plugin that drives controller vibration). On storage that tells letter case apart the game did not find it, on every firmware: GTA VI did not start and Wwise games could lose vibration. Builds now put the Wwise plugins in the backport under the name the game loads, including plugins the build did not change; Apply renames them in the game folder and Restore puts the dump's names back. The result lists every renamed file.
+- **PS5 Pro PSSR check:** every Pro build checks its PSSR library and stops if it would not read the game's PSSR version. The GTA VI title recipe's Pro package is now V26 PRO.
+
 ## 18 December 2026 — 0.3.6-test3 (testing build)
 
 0.3.6-test2 with a fix for the Console Logs hang capture. The engine is the same, so every game builds exactly the same files as with 0.3.6-test2. Not run on a console.

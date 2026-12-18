@@ -19,13 +19,15 @@
 
 ---
 
-## Current testing build — 0.3.6-test3 (18 December 2026)
+## Current testing build — 0.3.6-test4 (18 December 2026)
 
-### **[⬇ Download 0.3.6-test3](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test3)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.6-test4](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test4)** — Windows, Linux and macOS
 
-**New in 0.3.6-test3:** a fix for the **Console Logs hang capture**. On firmware 4.03 and 4.50 every capture stopped at the thread list with `wire status 0xF0000001` ([#43](https://github.com/kerrdec97/PS5-Backport-GUI/issues/43), [#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)): the debugger payload, ps5debug-NG 1.3.2, gave up on a running game's thread list. The capture now pauses the game just while it reads the list, and the program sends **ps5debug-NG 1.3.3**. **Restart your console before you send the payloads from this build**, or the old payload keeps answering. Not yet run on a console. The engine is the same as 0.3.6-test2, so every game builds the same files.
+**New in 0.3.6-test4:** **file names spelled the way the game loads them.** Some dumps spell a file in the wrong letter case, for example `prx/akmotion.prx` where the Wwise sound engine loads `AkMotion.prx` (the plugin that drives controller vibration). On console storage that tells letter case apart the game then does not find it, on every firmware: GTA VI did not start and Wwise games could lose vibration. Builds now put these files in the backport under the right name (Apply renames them in the game folder, Restore puts the old names back). If an old wrongly spelled file such as `akmotion.prx` is still on the console next to the new one, delete it. Also: every **PS5 Pro** build now checks its PSSR library, and the GTA VI Pro package is V26 PRO. Not yet run on a console. The engine is the same as 0.3.6-test3.
 
-> **Not run on a console as a whole.** If something that worked with 0.3.6-test2 does not work with this build, please [open an issue](https://github.com/kerrdec97/PS5-Backport-GUI/issues) and go back to [0.3.6-test2](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test2), which stays available.
+> **Not run on a console as a whole.** If something that worked with 0.3.6-test3 does not work with this build, please [open an issue](https://github.com/kerrdec97/PS5-Backport-GUI/issues) and go back to [0.3.6-test3](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test3), which stays available.
+
+**From 0.3.6-test3:** a fix for the **Console Logs hang capture**. On firmware 4.03 and 4.50 every capture stopped at the thread list with `wire status 0xF0000001` ([#43](https://github.com/kerrdec97/PS5-Backport-GUI/issues/43), [#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)): the debugger payload, ps5debug-NG 1.3.2, gave up on a running game's thread list. The capture now pauses the game just while it reads the list, and the program sends **ps5debug-NG 1.3.3**. **Restart your console before you send the payloads from this build**, or the old payload keeps answering. Not yet run on a console.
 
 **From 0.3.6-test2:** proven packages for **Pure Pool Pro** 01.011.000 (offline fix for the title-screen crash, working on a console) and **Phantom Blade Zero** 01.304.642 (start-up crash fixed: Target SDK 4 for FW 4.xx, Target SDK 5 or higher for FW 5.00 and later, PS5 Pro for Pro FW 9.00 and later: all three working on a console), made from your own unmodified dump. **Which Target SDK?** Your console's SDK is the first number of its firmware (FW 9.60 = SDK 9, FW 10.01 = SDK 10). SDK 4 runs on most consoles, but not for every game: **if a game fails with SDK 4 on firmware 5.00 or later, build it again with a higher Target SDK before you report it.** Click the line under Target SDK in the program for the full explanation.
 
