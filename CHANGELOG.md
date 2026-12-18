@@ -2,6 +2,14 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 18 December 2026 — 0.3.6-test3 (testing build)
+
+0.3.6-test2 with a fix for the Console Logs hang capture. The engine is the same, so every game builds exactly the same files as with 0.3.6-test2. Not run on a console.
+
+- **Hang capture, thread list** ([#43](https://github.com/kerrdec97/PS5-Backport-GUI/issues/43), [#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)): on firmware 4.03 and 4.50 every capture stopped at the thread list with `wire status 0xF0000001` and a closed connection. ps5debug-NG 1.3.2 gave up on a running game's thread list (fixed by its author in 1.3.3). The capture now pauses the game just while it reads the list, and the program sends **ps5debug-NG 1.3.3**. Restart the console before you send the payloads from this build: a payload stays loaded until a restart.
+- A capture whose connection ps5debug-NG closed now says that ps5debug-NG lets the game go by itself; on Windows such a connection no longer shows as a raw "connection aborted" error. `capture.json` records whether the game was paused for the thread list and whether the console's connection back to the PC (TCP port 755) arrived.
+- Phantom Blade Zero: all three packages (V1 FW 4.xx, V2 FW 5.00+, V2 PRO) confirmed working.
+
 ## 17 December 2026 — 0.3.6-test2 (testing build)
 
 0.3.6-test1 with two more proven game packages and help with the Target SDK. The engine is the same, so every other game builds exactly the same files as with 0.3.6-test1.
