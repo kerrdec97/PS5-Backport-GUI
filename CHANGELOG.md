@@ -2,6 +2,16 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 21 December 2026 — 0.3.6-test7 (testing build)
+
+0.3.6-test6 with four fixes to the PS5 Pro console build. New engine. Not run on a console.
+
+- **Assassin's Creed Black Flag** is no longer refused: the check on every Pro build mistook a question the PSSR library answers itself for a fault.
+- **"Base mode" answers that the Pro step could not reach** are now Pro mode in a PS5 Pro build. Gran Turismo 7 decides it is on a Pro from exactly this answer.
+- **Dying Light The Beast** is no longer refused because its PSSR model file is already in the package.
+- **Silent Hill Townfall**, and any package with the same PSSR library and no PSSR version of its own, no longer stops early: the game files' Pro checks are done.
+- The Onimusha Dawn of Dreams backport is left as it is: its answer comes from a hand-made patch the step does not recognise, and the log says so.
+
 ## 21 December 2026 — 0.3.6-test6 (testing build)
 
 0.3.6-test5 with one fix. Same engine. Not run on a console.

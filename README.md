@@ -19,11 +19,13 @@
 
 ---
 
-## Current testing build — 0.3.6-test6 (21 December 2026)
+## Current testing build — 0.3.6-test7 (21 December 2026)
 
-### **[⬇ Download 0.3.6-test6](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test6)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.6-test7](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test7)** — Windows, Linux and macOS
 
-**New in 0.3.6-test6:** **the Call of Duty 01.113.000 package everybody has can be built again** ([#49](https://github.com/kerrdec97/PS5-Backport-GUI/issues/49)). Its 22 cut-off libraries made the dump check stop the build ("files are incomplete"), so the proven package added in 0.3.6-test5 could not be made. Those known files are now a note in the log; any other cut-off file stops the run as before. Everything else, the engine included, is the same as 0.3.6-test5.
+**New in 0.3.6-test7:** **four fixes to the PS5 Pro console build**, found by reading 72 PS5 Pro test builds back file by file instead of trusting that a build "ran on a Pro". Assassin's Creed Black Flag is no longer refused by a false alarm in the PSSR check. A game that was still told "base mode" below firmware 11.00 (Gran Turismo 7 decides it is on a Pro from that answer) is now told Pro mode. Dying Light The Beast is no longer refused because its PSSR model file is already in the package. Silent Hill Townfall, and any package with the same PSSR library, now gets its game files' Pro checks done instead of stopping early. Builds for a base PS5 are unchanged.
+
+**From 0.3.6-test6:** **the Call of Duty 01.113.000 package everybody has can be built again** ([#49](https://github.com/kerrdec97/PS5-Backport-GUI/issues/49)). Its 22 cut-off libraries made the dump check stop the build ("files are incomplete"), so the proven package added in 0.3.6-test5 could not be made. Those known files are now a note in the log; any other cut-off file stops the run as before. Everything else, the engine included, is the same as 0.3.6-test5.
 
 **From 0.3.6-test5:** **PS5 Pro mode in every game file.** Until now a PS5 Pro build changed the Pro checks of `eboot.bin` only, and the backport's graphics library always answered "not a PS5 Pro", which is the likely reason Pro options or PSSR were missing in some backports. A build with **PS5 Pro console** ticked now changes every game executable, the graphics library answers from the console's own Pro check, and every Pro build is read back before it is kept. **If a game ran on your PS5 Pro without its Pro options, rebuild it with this version and tell us what you see.** Also: a **12-channel main audio port** (no sound or very quiet voices on a backport) is found and made 8-channel automatically for the FW 4xx build and Target SDK 5 to 9; proven packages for **GTA VI 01.003.001** (base consoles; the Pro package is not confirmed) and **Call of Duty 01.113.000** (base and PS5 Pro, working on consoles); **game packages (.pkg) as a build source** with your own copy of fpkg-cli ([#48](https://github.com/kerrdec97/PS5-Backport-GUI/issues/48)); and Capture hang checks the PC's firewall first ([#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)). The engine is new, so builds can differ from 0.3.6-test4.
 
