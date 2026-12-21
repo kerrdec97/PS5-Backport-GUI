@@ -2,6 +2,16 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 21 December 2026 — 0.3.6-test5 (testing build)
+
+0.3.6-test4 with PS5 Pro mode in every game file, an automatic 12-channel audio fix, two more proven game packages and game packages (.pkg) as a build source. The engine is new. Not run on a console.
+
+- **PS5 Pro console covers the whole game:** a PS5 Pro build used to change the Pro checks of `eboot.bin` only, and the backport's graphics library always answered "not a PS5 Pro". The PSSR library and many games read their Pro flag from that library, and many games keep Pro checks in other files. A Pro build now changes every game executable, the graphics library answers from the console's own Pro check, and the finished build is read back: a file that still answers "not a PS5 Pro" stops the build and is named. A game whose only Pro check goes through the graphics library is no longer refused.
+- **12-channel main audio port:** a game built with a newer SDK can open its main sound port with 12 channels (7.1.4), which a backport with a lower SDK label does not get: no sound, or very quiet voices. The engine finds this in every game executable and applies the game's own 8-channel set-up for the FW 4xx build and Target SDK 5 to 9. A layout it does not recognise is not changed and is named as a warning. 7.1.4 output becomes 7.1 where it is applied.
+- **Proven packages:** GTA VI 01.003.001 (PPSA01547; works on base consoles, the Pro package is not confirmed on a PS5 Pro) and Call of Duty 01.113.000 (PPSA01649, PPSA07950; works on base consoles and on a PS5 Pro), made from your own unmodified files.
+- **Game packages (.pkg) as a build source** ([#48](https://github.com/kerrdec97/PS5-Backport-GUI/issues/48)): a fake package made from a dump can be dropped on the window. It needs your own copy of fpkg-cli (Settings > Game packages); retail packages cannot be read on a PC. Optionally the backport is also made as an installable update package, which needs Sony's Publishing Tools (not included).
+- **Capture hang** ([#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)): the capture checks Windows Firewall before it attaches. When the console's connection back to the PC (TCP port 755) would be blocked, it stops with that reason and the Log Sender offers to add the rule.
+
 ## 18 December 2026 — 0.3.6-test4 (testing build)
 
 0.3.6-test3 with two fixes. The engine is the same. Not run on a console.
