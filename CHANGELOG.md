@@ -2,6 +2,12 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 21 December 2026 — 0.3.6-test6 (testing build)
+
+0.3.6-test5 with one fix. Same engine. Not run on a console.
+
+- **Call of Duty 01.113.000 "files are incomplete"** ([#49](https://github.com/kerrdec97/PS5-Backport-GUI/issues/49)): the package everybody has holds 22 libraries that are shorter than their own headers say, and the dump check stopped the build before the proven package added in 0.3.6-test5 could be made. A cut-off file that is byte for byte the file a proven package is made from is now a note in the log, and the build goes ahead. Any other cut-off file stops the run as before.
+
 ## 21 December 2026 — 0.3.6-test5 (testing build)
 
 0.3.6-test4 with PS5 Pro mode in every game file, an automatic 12-channel audio fix, two more proven game packages and game packages (.pkg) as a build source. The engine is new. Not run on a console.
