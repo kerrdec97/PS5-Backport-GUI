@@ -2,6 +2,15 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 22 December 2026 — 0.3.6-test9 (testing build)
+
+0.3.6-test8 with new PS5 Pro packages for three games. PSSR and every other PS5 Pro feature are now on by default in every PS5 Pro console build. Same engine, so base PS5 builds and every other game come out the same.
+
+- **GTA VI 01.003.001 (PPSA01547) and 01.002.001 (PPSA38500):** no more dark patches and flicker in the sky with PSSR ([#47](https://github.com/kerrdec97/PS5-Backport-GUI/issues/47)). The 01.003.001 package works on a PS5 Pro; 01.002.001 has not been run yet.
+- **Phantom Blade Zero 01.304.642:** PSSR is now told the console is a PS5 Pro; before, it was told it was not. Not run on a console yet.
+- **Call of Duty 01.113.000:** two more of its game files stay in Pro mode on firmware below 11.00. Not run on a console yet.
+- **The ready-made packages now follow the same rule as every other Pro build:** the program does not keep one whose PSSR and Pro checks are not on.
+
 ## 22 December 2026 — 0.3.6-test8 (testing build)
 
 0.3.6-test7 with one fix to the hang capture (Log Sender 1.3.2). Same engine, so builds come out the same. Not run on a console.

@@ -19,11 +19,13 @@
 
 ---
 
-## Current testing build — 0.3.6-test8 (22 December 2026)
+## Current testing build — 0.3.6-test9 (22 December 2026)
 
-### **[⬇ Download 0.3.6-test8](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test8)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.6-test9](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test9)** — Windows, Linux and macOS
 
-**New in 0.3.6-test8:** **Capture hang reads every thread of the game** ([#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)). On consoles that refuse to pause threads one by one, the program read only the threads whose names it knew, often without the game's main thread. If a capture of yours said "4 of 37 threads read" or similar, please take it again. The engine is the same as in 0.3.6-test7, so there is nothing to rebuild.
+**New in 0.3.6-test9:** **PSSR and every other PS5 Pro feature are on by default in every PS5 Pro console build**, with nothing extra to tick. The ready-made Pro packages of three games are new: GTA VI 01.003.001 and 01.002.001 no longer get dark patches and flicker in the sky with PSSR ([#47](https://github.com/kerrdec97/PS5-Backport-GUI/issues/47)), PSSR in Phantom Blade Zero is told the console is a PS5 Pro, and Call of Duty 01.113.000 stays in Pro mode in two more of its game files on firmware below 11.00. The GTA VI 01.003.001 package works on a PS5 Pro; the other three have not been run on a console yet. Rebuild only if you play one of these games on a PS5 Pro.
+
+**From 0.3.6-test8:** **Capture hang reads every thread of the game** ([#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)). On consoles that refuse to pause threads one by one, the program read only the threads whose names it knew, often without the game's main thread. If a capture of yours said "4 of 37 threads read" or similar, please take it again. The engine is the same as in 0.3.6-test7, so there is nothing to rebuild.
 
 **From 0.3.6-test7:** **four fixes to the PS5 Pro console build**, found by reading 72 PS5 Pro test builds back file by file instead of trusting that a build "ran on a Pro". Assassin's Creed Black Flag is no longer refused by a false alarm in the PSSR check. A game that was still told "base mode" below firmware 11.00 (Gran Turismo 7 decides it is on a Pro from that answer) is now told Pro mode. Dying Light The Beast is no longer refused because its PSSR model file is already in the package. Silent Hill Townfall, and any package with the same PSSR library, now gets its game files' Pro checks done instead of stopping early. Builds for a base PS5 are unchanged.
 
