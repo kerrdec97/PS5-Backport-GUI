@@ -2,6 +2,12 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 22 December 2026 — 0.3.6-test8 (testing build)
+
+0.3.6-test7 with one fix to the hang capture (Log Sender 1.3.2). Same engine, so builds come out the same. Not run on a console.
+
+- **Capture hang reads every thread of the game.** Some consoles (seen on FW 4.50) refuse to pause a game's threads one by one. The program then read only the threads whose names it knew: 4 of 37 in Metal Gear Solid 4, without the game's main thread ([#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)). It now reads all of them, the main thread first.
+
 ## 21 December 2026 — 0.3.6-test7 (testing build)
 
 0.3.6-test6 with four fixes to the PS5 Pro console build. New engine. Not run on a console.

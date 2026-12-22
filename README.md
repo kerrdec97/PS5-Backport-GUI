@@ -19,11 +19,13 @@
 
 ---
 
-## Current testing build — 0.3.6-test7 (21 December 2026)
+## Current testing build — 0.3.6-test8 (22 December 2026)
 
-### **[⬇ Download 0.3.6-test7](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test7)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.6-test8](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test8)** — Windows, Linux and macOS
 
-**New in 0.3.6-test7:** **four fixes to the PS5 Pro console build**, found by reading 72 PS5 Pro test builds back file by file instead of trusting that a build "ran on a Pro". Assassin's Creed Black Flag is no longer refused by a false alarm in the PSSR check. A game that was still told "base mode" below firmware 11.00 (Gran Turismo 7 decides it is on a Pro from that answer) is now told Pro mode. Dying Light The Beast is no longer refused because its PSSR model file is already in the package. Silent Hill Townfall, and any package with the same PSSR library, now gets its game files' Pro checks done instead of stopping early. Builds for a base PS5 are unchanged.
+**New in 0.3.6-test8:** **Capture hang reads every thread of the game** ([#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)). On consoles that refuse to pause threads one by one, the program read only the threads whose names it knew, often without the game's main thread. If a capture of yours said "4 of 37 threads read" or similar, please take it again. The engine is the same as in 0.3.6-test7, so there is nothing to rebuild.
+
+**From 0.3.6-test7:** **four fixes to the PS5 Pro console build**, found by reading 72 PS5 Pro test builds back file by file instead of trusting that a build "ran on a Pro". Assassin's Creed Black Flag is no longer refused by a false alarm in the PSSR check. A game that was still told "base mode" below firmware 11.00 (Gran Turismo 7 decides it is on a Pro from that answer) is now told Pro mode. Dying Light The Beast is no longer refused because its PSSR model file is already in the package. Silent Hill Townfall, and any package with the same PSSR library, now gets its game files' Pro checks done instead of stopping early. Builds for a base PS5 are unchanged.
 
 **From 0.3.6-test6:** **the Call of Duty 01.113.000 package everybody has can be built again** ([#49](https://github.com/kerrdec97/PS5-Backport-GUI/issues/49)). Its 22 cut-off libraries made the dump check stop the build ("files are incomplete"), so the proven package added in 0.3.6-test5 could not be made. Those known files are now a note in the log; any other cut-off file stops the run as before. Everything else, the engine included, is the same as 0.3.6-test5.
 
