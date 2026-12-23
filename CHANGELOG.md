@@ -2,6 +2,16 @@
 
 Every build since 0.3.1 has full notes on the [releases page](https://github.com/kerrdec97/PS5-Backport-GUI/releases). This page lists the highlights.
 
+## 23 December 2026 — 0.3.6-test11 (testing build)
+
+0.3.6-test9 with save fixes and better support for game packages. New engine. There was no public 0.3.6-test10.
+
+- **Unity games with Sony's save code inside the main game file can save.** The save fix only looked in a separate file. **Nickelodeon Extreme Tennis Next! (PPSA34342)** saves on a console with this fix. Planet of Lana, 15in1 Solitaire, REYNATIS, Ufouria 2, The Karate Kid: Street Rumble and Motorcycle Mechanic Simulator 2021 get it too; not tried on a console yet.
+- **Baldur's Gate 3 01.800.905 (PPSA14002):** a save mode that older firmware does not accept is now found and changed. Not tried on a console yet.
+- **The build's notes say when a game makes saves and the program does not recognise how.** Before, nothing was said.
+- **Game packages (.pkg)** are read with your own copy of Sony's Publishing Tools, found by itself in a folder named `tools` beside the program ([#48](https://github.com/kerrdec97/PS5-Backport-GUI/issues/48)). They are not included. fpkg-cli still works for reading.
+- **The optional update package** holds every file of the backport, and is only made when the game package was made with Sony's Publishing Tools. Not tested on a console yet: keep the ZIP.
+
 ## 22 December 2026 — 0.3.6-test9 (testing build)
 
 0.3.6-test8 with new PS5 Pro packages for three games. PSSR and every other PS5 Pro feature are now on by default in every PS5 Pro console build. Same engine, so base PS5 builds and every other game come out the same.

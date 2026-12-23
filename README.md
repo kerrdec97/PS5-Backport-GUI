@@ -19,11 +19,13 @@
 
 ---
 
-## Current testing build — 0.3.6-test9 (22 December 2026)
+## Current testing build — 0.3.6-test11 (23 December 2026)
 
-### **[⬇ Download 0.3.6-test9](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test9)** — Windows, Linux and macOS
+### **[⬇ Download 0.3.6-test11](https://github.com/kerrdec97/PS5-Backport-GUI/releases/tag/testing-0.3.6-test11)** — Windows, Linux and macOS
 
-**New in 0.3.6-test9:** **PSSR and every other PS5 Pro feature are on by default in every PS5 Pro console build**, with nothing extra to tick. The ready-made Pro packages of three games are new: GTA VI 01.003.001 and 01.002.001 no longer get dark patches and flicker in the sky with PSSR ([#47](https://github.com/kerrdec97/PS5-Backport-GUI/issues/47)), PSSR in Phantom Blade Zero is told the console is a PS5 Pro, and Call of Duty 01.113.000 stays in Pro mode in two more of its game files on firmware below 11.00. The GTA VI 01.003.001 package works on a PS5 Pro; the other three have not been run on a console yet. Rebuild only if you play one of these games on a PS5 Pro.
+**New in 0.3.6-test11:** **save fixes.** Some Unity games carry Sony's save code inside the main game file, where the save fix did not look, so the console refused every save. The program now finds it there too. **Nickelodeon Extreme Tennis Next! (PPSA34342) saves on a console with this fix.** Planet of Lana, 15in1 Solitaire, REYNATIS, Ufouria 2, The Karate Kid: Street Rumble and Motorcycle Mechanic Simulator 2021 get it as well, and Baldur's Gate 3 gets a different save fix; none of those has been tried on a console yet. If one of these games could not save, build it again with this version. Also: game packages (.pkg) are read with your own copy of Sony's Publishing Tools, and the optional update package holds every file of the backport ([#48](https://github.com/kerrdec97/PS5-Backport-GUI/issues/48); no update package has been tested on a console yet, so keep the ZIP). There was no public 0.3.6-test10.
+
+**From 0.3.6-test9:** **PSSR and every other PS5 Pro feature are on by default in every PS5 Pro console build**, with nothing extra to tick. The ready-made Pro packages of three games are new: GTA VI 01.003.001 and 01.002.001 no longer get dark patches and flicker in the sky with PSSR ([#47](https://github.com/kerrdec97/PS5-Backport-GUI/issues/47)), PSSR in Phantom Blade Zero is told the console is a PS5 Pro, and Call of Duty 01.113.000 stays in Pro mode in two more of its game files on firmware below 11.00. The GTA VI 01.003.001 package works on a PS5 Pro; the other three have not been run on a console yet. Rebuild only if you play one of these games on a PS5 Pro.
 
 **From 0.3.6-test8:** **Capture hang reads every thread of the game** ([#2](https://github.com/kerrdec97/PS5-Backport-GUI/issues/2)). On consoles that refuse to pause threads one by one, the program read only the threads whose names it knew, often without the game's main thread. If a capture of yours said "4 of 37 threads read" or similar, please take it again. The engine is the same as in 0.3.6-test7, so there is nothing to rebuild.
 
